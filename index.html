@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All HTML Tags - Demo Page</title>
+
+</head>
+<body>
+    <h1>All HTML Tags Demo</h1>
+    <p>pure HTML-no CSS, no JavaScript</p>
+    <UL>
+        <li><a href="text">Text</a></li>
+        <li><a href="list">List</a></li>
+        <li><a href="tables">Tables</a></li>
+        <li><a href="forms">Forms</a></li>
+        <li><a href="media">Media</a></li>
+        <li><a href="interactive">Interactive</a></li>
+    </UL>
+    <h2>1. Text Tags</h2>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+    <p>This is a pragraph with <b>bold,strong</b>,<cite>italic,emphasis,</cite><u>underline</u>,<s>strikethrough</s>,<small>small,</small><mark>highlight</mark>,<s>deleted</s>,<u>inserted</u>,H<sub>2</sub>O,and x<sup>2</sup>.</p>
+    <pre>
+Line break
+after this. Long Word: supercalifragilistic.
+    </pre>
+<hr>
+<p><abbr title="HyperText Markup Language">HTML</abbr> is <cite>a markup language.</cite> Press <kbd>ctrl + c.</kbd> Output:
+<kbd>Hello World.</kbd> Variable: <cite>x.</cite> Inline <kbd>console.log("hi").</kbd></p>
+
+<pre>
+"Short inline quote."-
+
+     This is a long block quotation.
+
+preformatted
+    text keeps     spaces
+        and line breaks.
+
+Date: 8 December 2026 | Product:Laptop
+
+<p>مرحبا and reversed text</p>
+ 
+<ruby>
+漢  <rt>kan</rt>-rubby annotation.
+</ruby>
+
+A span inside a paragraph.
+
+Contact: hello@example.com
+Chennai, Tamil Nadu, India
+This is a div block.
+</pre>
+
+<h2>2. Lists</h2>
+<h3>Unordered</h3>
+
+<ul>
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Mango</li>
+</ul>
+
+<h3>Ordered</h3>
+
+<ol>
+    <li>First</li>
+    <li>Second</li>
+    <li>Third</li>
+
+</ol>
+
+<h3>Menu</h3>
+
+<ul>
+    <li>Open</li>
+    <li>Save</li>
+</ul>
+</pre>
+
+
+<h3>Description List</h3>
+<pre>
+HTML
+    Structure of a web page
+CSS
+    Styling of a web page
+</pre>
+  
+
+<h2>3. Table</h2>
+
+<table border="2">
+    <thead>
+        <caption>Student Marks</caption>
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+     </thead>
+        <tbody>
+            <tr>
+            <td>Arun</td>
+            <td>Maths</td>
+            <td>92</td>
+        </tr>
+        <tr>
+            <td>Divya</td>
+            <td>Science</td>
+            <td>88</td>
+        </tr>
+        <tr>
+            <td colspan="2">Total</td>
+            <td>180</td>
+        </tr>
+
+    </tbody>
+    </table>
+<h2>Form Tags</h2>
+
+<table border="2">  
+<tr>
+
+
+    <fieldset>
+        <legend>Registration</legend>
+    <p>
+        <label>Name:</label>
+        <input type="text" placeholder="Your Name">
+  
+    </p>
+  <p>
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email">
+  </p>
+  
+  <p><label>Password:</label>
+    <input type="password" placeholder="Enter your password">
+  </p>
+  
+  <p>
+    <label>Age:</label>
+    <input type="number" value="1" min="1" man="100">
+  </p>
+  <p>
+    <label>Phone:</label>
+    <input type="number" placeholder="Enter your phone number">
+  </p>
+  <p>
+    <label>Website:</label>
+    <input type="url" placeholder="Enter your Website">
+  </p>
+  <p>
+    <label>Search:</label>
+    <input type="search" placeholder="Use to search">
+  </p>
+  <p>
+    <label>Date</label> 
+    <input type="date">
+    <label>Time</label>
+    <input type="time">
+  </p>
+  <p>
+    <label>Month</label>
+    <input type="month">
+    <label>Week</label>
+    <input type="week">
+  </p>
+  <p>
+  <label>Date & time:</label>
+  <input type="datetime-local">
+  </p>
+  <p>
+    <label>Color:</label>
+    <input type="color" value="blue">
+  </p>
+  <p>
+    <label>Range</label>
+    <input type="range">
+  </p>
+  <p>
+    <label>File</label>
+    <input type="file">
+  </p>
+  <p>
+    <label>Gender:</label>
+    <input type="radio" name="genter" value="male">male
+    <input type="radio" name="gender" value="female">female
+  </p>
+  <p>
+    <label>Hobbies:</label>
+    <input type="checkbox" value="Music">Music
+    <input type="checkbox" value="Sports">Sports
+  </p>
+  <p>
+    <label>City:</label>
+    <select type="City">City
+    <option value="Chennai">Chennai</option>
+    <option value="madurai">madurai</option>
+    <option value="coimbatore">coimbatore</option>
+    </select>
+  </p>
+  <p>
+    <label>browser</label>
+    <input list="browsers">
+    <datalist id="browsers">
+        <option value="Chrome">Chrome</option>
+        <option value="Firefox">Firefox</option>
+        <option value="Safari">Safari</option>
+    </datalist>
+  </p>
+  <p>
+    <label>Message:</label>
+    <br>
+    <textarea type="message" placeholder="Type here..."></textarea>
+  </p>
+  <p>
+    <button type="submit">submit</button>
+    <button type="reset">reset</button>
+    <input type="submit" value="Input submit">
+    <input type="button" value="Input Button">
+    <input type="button" style="background-color: orange; width: 45px;;">
+  </p>
+  </pre>
+  </fieldset>
+
+</table>
+<pre>
+Output: 42
+</pre>
+<p>
+    <label>Progress</label>
+    <progress type="progress" value="66" max="100">66%</progress>
+</p>
+<p>
+  <label>Meter:</label>
+  <meter type="meter" value="0.6">65%</meter>
+</p>
+<h2>5. Media & Embedded</h2>
+<Pre>
+     <img src="https://placehold.co/300x150/008080/white?text=image+tag" alt="image tag">
+      An image inside figure with figcaption
+</Pre>
+<img src="https://placehold.co/45x45/003399/003399" alt="Blue square placehold">
+</pre>
+<h2>Image Map</h2>
+<img alt="Two clickable areas" usemap="#shapes" width="200" height="100"
+     src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100'%3E%3Crect width='100' height='100' fill='%23f1c40f'/%3E%3Crect x='100' width='100' height='100' fill='%23e8795a'/%3E%3C/svg%3E">
+<map name="shapes">
+  <area shape="rect" coords="0,0,100,100" href="https://www.google.com" alt="Yellow box">
+  <area shape="rect" coords="100,0,200,100" href="https://www.youtube.com" alt="Orange box">
+</map>
+<h3>Audio &amp; Video</h3>
+<audio controls src="sound.mp3"></audio>
+<video controls width="320" height="180" src="movie.mp4"></video>
+idth="120" height="50">
+  <circle cx="31" cy="25" r="25" fill="purple"/>
+  <rect x="66" width="50" height="50" fill="darkgreen"/>
+</svg>
+<h2>SVG, MathML, Canvas</h2>
+<svg width="120" height="50">
+  <circle cx="31" cy="25" r="25" fill="purple"/>
+  <rect x="66" width="50" height="50" fill="darkgreen"/>
+</svg>
+<math><mfrac><mi>a</mi><mi>b</mi></mfrac><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></math>
+<canvas width="150" height="60"></canvas>
+
+     
+<h2>Iframe, Embed, Object</h2>
+<iframe src="https://example.com" title="Example iframe" width="300" height="150"></iframe>
+  Fallback content
+</object>
+<h2>6. Interactive &amp; Semantic</h2>
+<details><summary><b>Click to expand</b></summary><p>Hidden content shown using details and summary.</p></details>
+<dialog open><p>This is a dialog element.</p></dialog>
+<search><p>Search landmark element.</p></search>
+
+<h3>Article</h3>
+<article><p>Independent, self-contained content.</p></article>
+
+<h3>Aside</h3>
+<aside><p>Side note related to the main content.</p></aside>
+
+<p>
+  Links:
+  <a href="https://example.com">External link</a> |
+  <a href="#text">Jump to Text</a> |
+  <a href="mailto:hello@example.com">Email</a> |
+  <a href="tel:+910000000000">Call</a>
+</p>
+
+<hr>
+<p>&copy; 2026 &ndash; HTML tags demo page. Made with pure HTML.</p>
+</body>
+</html>
